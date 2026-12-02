@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there, I'm Kaushal Agrawal 👋
 
-<!--
-**kaushalagrawal06/kaushalagrawal06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Finance Business Analyst and Compliance Specialist with international experience across Germany, India, and global remote projects — building high-growth digital ventures and B2B trade operations.
 
-Here are some ideas to get you started:
+### 🚀 Ventures
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[NexWerk](https://nexwerk.app)** — Munich-based Web Design Agency, SEO/AEO/GEO/LLMO Search Optimization, Autonomous AI Agents & Social Media Marketing across Germany & Europe. ([https://nexwerk.app](https://nexwerk.app))
+- **[Aarav Broking](https://aaravbroking.com)** — B2B Agri-Commodity, Oilseed Meals (Soya Meal DOC, Rapeseed Meal), Yellow Maize, Poultry/Layer/Fish/Cattle Feed & Edible Oils Brokerage (India & Global Export). ([https://aaravbroking.com](https://aaravbroking.com))
+
+### 🌐 Connect
+
+- **NexWerk:** [https://nexwerk.app](https://nexwerk.app)
+- **Aarav Broking:** [https://aaravbroking.com](https://aaravbroking.com)
+- **LinkedIn:** [linkedin.com/in/kaushal-business-analyist](https://www.linkedin.com/in/kaushal-business-analyist/)
